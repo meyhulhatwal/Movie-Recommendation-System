@@ -14,7 +14,7 @@ This project is a movie recommendation system built using Python. It leverages m
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/HarshSaxena837/Movie-Recommendation-System-.git
+    git clone https://github.com/meyhulhatwal/Movie-Recommendation-System-.git
     cd Movie-Recommendation-System-
     ```
 
